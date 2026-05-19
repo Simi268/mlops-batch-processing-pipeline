@@ -1,0 +1,49 @@
+2026-05-19 10:44:41,421 - INFO - Job started
+2026-05-19 10:44:41,435 - INFO - Config loaded successfully
+2026-05-19 10:44:41,476 - ERROR - Missing required column: close
+2026-05-19 10:44:41,477 - INFO - Job ended
+2026-05-19 10:46:43,497 - INFO - Job started
+2026-05-19 10:46:43,497 - INFO - Config loaded successfully
+2026-05-19 10:46:43,518 - ERROR - Missing required column: close
+2026-05-19 10:46:43,519 - INFO - Job ended
+2026-05-19 10:49:14,826 - INFO - Job started
+2026-05-19 10:49:14,828 - INFO - Config loaded successfully
+2026-05-19 10:49:14,853 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-19 10:49:14,854 - INFO - Job ended
+2026-05-19 10:51:01,450 - INFO - Job started
+2026-05-19 10:51:01,452 - INFO - Config loaded successfully
+2026-05-19 10:51:01,467 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-19 10:51:01,468 - INFO - Job ended
+2026-05-19 10:52:22,400 - INFO - Job started
+2026-05-19 10:52:22,401 - INFO - Config loaded successfully
+2026-05-19 10:52:22,417 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-19 10:52:22,418 - INFO - Job ended
+2026-05-19 10:55:03,366 - INFO - Job started
+2026-05-19 10:55:03,367 - INFO - Config loaded successfully
+2026-05-19 10:55:03,387 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-19 10:55:03,387 - INFO - Job ended
+2026-05-19 10:56:34,999 - INFO - Job started
+2026-05-19 10:56:35,000 - INFO - Config loaded successfully
+2026-05-19 10:56:35,010 - ERROR - bad delimiter value
+2026-05-19 10:56:35,010 - INFO - Job ended
+2026-05-19 10:57:53,101 - INFO - Job started
+2026-05-19 10:57:53,103 - INFO - Config loaded successfully
+2026-05-19 10:57:53,131 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-19 10:57:53,132 - INFO - Job ended
+2026-05-19 11:01:57,210 - INFO - Job started
+2026-05-19 11:01:57,211 - INFO - Config loaded successfully
+2026-05-19 11:01:57,235 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-19 11:01:57,235 - INFO - Job ended
+2026-05-19 11:03:39,816 - INFO - Job started
+2026-05-19 11:03:39,817 - INFO - Config loaded successfully
+2026-05-19 11:03:39,833 - ERROR - Missing required column: close. Found columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-19 11:03:39,833 - INFO - Job ended
+2026-05-19 11:06:34,328 - INFO - Job started
+2026-05-19 11:06:34,329 - INFO - Config loaded successfully
+2026-05-19 11:06:34,333 - ERROR - substring not found
+2026-05-19 11:06:34,333 - INFO - Job ended
+2026-05-19 11:09:16,430 - INFO - Job started
+2026-05-19 11:09:16,432 - INFO - Config loaded successfully
+2026-05-19 11:09:16,463 - INFO - Dataset loaded with 10000 rows
+2026-05-19 11:09:16,472 - INFO - Processing completed successfully
+2026-05-19 11:09:16,473 - INFO - Job ended
